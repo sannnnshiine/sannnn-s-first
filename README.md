@@ -1,3 +1,2 @@
-# sannnn-s-first
-SANNNN'S FIRST PROJECT ON GITHUB AAAAAAAA-
-not the BEST but still GOOD 
+# sannnn-s-first-GITHUB-project
+not the BEST but still GOOD AAAAAAAAAAAAAAAAAAA-
